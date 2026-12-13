@@ -1,0 +1,8 @@
+{
+  "random_state": 42,
+  "max_clusters": 8,
+  "n_samples": 600,
+  "output_dir": "outputs",
+  "plot_filename": "silhouette_scores.png",
+  "cluster_filename": "clustered_patients.csv"
+}
